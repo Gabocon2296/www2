@@ -1,0 +1,25 @@
+
+/* Professional, clean styles for OferMax - Ofertas Frías */
+:root{
+  --primary:#0077cc;
+  --accent:#00a6ff;
+  --muted:#6c757d;
+  --bg:#f8fafc;
+  --card:#ffffff;
+}
+body{background:var(--bg);font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; color:#041825;}
+.site-header{background:var(--card);}
+.brand-text .small{color:var(--muted);}
+.product-card .thumb{width:72px;height:56px;object-fit:cover;border-radius:8px;border:2px solid #fff;box-shadow:0 6px 18px rgba(2,6,23,0.08);}
+.badge-sale{position:absolute;left:12px;top:12px;background:#ff6b6b;color:#fff;padding:6px 10px;border-radius:8px;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,0.12);}
+.card.product-card{border-radius:14px;overflow:hidden;}
+.price-box .badge{font-size:0.8rem;padding:6px 8px;border-radius:8px;}
+.shipping-box{background:linear-gradient(90deg,#fff,#f7fbff);}
+.btn-primary{background:var(--primary);border-color:var(--primary);}
+.product-features li{margin-bottom:6px;}
+.stock-and-urgency{color:#444}
+footer{background:#fff}
+@media (max-width:767px){
+  .brand-text h1{font-size:1rem;}
+  .product-card .thumb{width:64px;height:48px;}
+}
